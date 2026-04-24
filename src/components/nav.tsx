@@ -108,7 +108,7 @@ export function Nav() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
+            transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] as const }}
             className="fixed inset-0 z-[60] bg-paper"
           >
             <div className="paper-grain" aria-hidden="true" />
@@ -144,7 +144,7 @@ export function Nav() {
                         transition={{
                           delay: 0.08 + i * 0.04,
                           duration: 0.7,
-                          ease: [0.16, 1, 0.3, 1],
+                          ease: [0.16, 1, 0.3, 1] as const,
                         }}
                       >
                         <Link

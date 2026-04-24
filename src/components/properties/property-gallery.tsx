@@ -104,7 +104,7 @@ export function PropertyGallery({ images, alt }: { images: string[]; alt: string
               key={images[index]}
               initial={{ opacity: 0, scale: 0.96 }}
               animate={{ opacity: 1, scale: 1 }}
-              transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
+              transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] as const }}
               className="relative w-full max-w-6xl aspect-[16/10]"
             >
               <Image

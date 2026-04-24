@@ -183,7 +183,7 @@ export function ValuationCalculator() {
               key={`${low}-${high}`}
               initial={{ opacity: 0, y: 8 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
+              transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] as const }}
             >
               <p className="display-xl text-paper leading-[0.86] tracking-[-0.045em]" style={{ fontSize: "clamp(2rem, 4vw, 3.4rem)" }}>
                 ${(low / 1_000_000).toFixed(2)}M

@@ -19,7 +19,7 @@ export function HomeHero() {
           <motion.div
             initial={{ y: 24, opacity: 0, filter: "blur(8px)" }}
             animate={{ y: 0, opacity: 1, filter: "blur(0)" }}
-            transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
+            transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] as const }}
             className="flex flex-wrap items-center gap-3 md:gap-5 font-mono text-[10px] uppercase tracking-[0.18em] text-stone"
           >
             <span className="inline-flex items-center gap-2">
@@ -39,7 +39,7 @@ export function HomeHero() {
             <motion.h1
               initial={{ y: 36, opacity: 0, filter: "blur(10px)" }}
               animate={{ y: 0, opacity: 1, filter: "blur(0)" }}
-              transition={{ delay: 0.1, duration: 1, ease: [0.16, 1, 0.3, 1] }}
+              transition={{ delay: 0.1, duration: 1, ease: [0.16, 1, 0.3, 1] as const }}
               className="display-xl text-ink"
               style={{ fontSize: "clamp(2.8rem, 7vw, 7rem)" }}
             >
@@ -58,7 +58,7 @@ export function HomeHero() {
             <motion.div
               initial={{ y: 24, opacity: 0 }}
               animate={{ y: 0, opacity: 1 }}
-              transition={{ delay: 0.55, duration: 0.9, ease: [0.16, 1, 0.3, 1] }}
+              transition={{ delay: 0.55, duration: 0.9, ease: [0.16, 1, 0.3, 1] as const }}
               className="mt-8 md:mt-10 grid grid-cols-1 md:grid-cols-12 gap-6 items-start"
             >
               <p className="md:col-span-7 text-base md:text-[17px] text-ink/75 leading-relaxed max-w-xl">
@@ -75,7 +75,7 @@ export function HomeHero() {
           <motion.div
             initial={{ y: 24, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
-            transition={{ delay: 0.85, duration: 0.9, ease: [0.16, 1, 0.3, 1] }}
+            transition={{ delay: 0.85, duration: 0.9, ease: [0.16, 1, 0.3, 1] as const }}
             className="mt-12 md:mt-16 lg:mt-0 grid grid-cols-2 md:grid-cols-4 gap-x-4 gap-y-6 border-t border-ink pt-5"
           >
             <Stat label="Closed Volume" value="$11.4B" sub="since 2009" />
@@ -90,7 +90,7 @@ export function HomeHero() {
           <motion.div
             initial={{ y: 32, opacity: 0, filter: "blur(12px)" }}
             animate={{ y: 0, opacity: 1, filter: "blur(0)" }}
-            transition={{ delay: 0.25, duration: 1.1, ease: [0.16, 1, 0.3, 1] }}
+            transition={{ delay: 0.25, duration: 1.1, ease: [0.16, 1, 0.3, 1] as const }}
             className="relative w-full h-full min-h-[420px] border border-ink overflow-hidden"
           >
             <Image

@@ -32,7 +32,7 @@ export function Reveal({
       transition={{
         duration: 0.9,
         delay,
-        ease: [0.16, 1, 0.3, 1],
+        ease: [0.16, 1, 0.3, 1] as const,
       }}
       className={className}
     >
@@ -76,6 +76,6 @@ export const staggerItem = {
     y: 0,
     opacity: 1,
     filter: "blur(0px)",
-    transition: { duration: 0.7, ease: [0.16, 1, 0.3, 1] },
+    transition: { duration: 0.7, ease: [0.16, 1, 0.3, 1] as const },
   },
 };
